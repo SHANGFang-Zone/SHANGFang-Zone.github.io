@@ -23,10 +23,10 @@ jobs:
     steps:
       - name: Download repository
         uses: actions/checkout@v4
-      - name: Extract website package
+      - name: Recover and extract website package
         run: |
           mkdir -p public
-          unzip -q site-source.zip -d extracted
+          unzip -FF site-source.zip -d extracted
           cp -a extracted/fang_shang_academic_website/. public/
       - name: Configure Pages
         uses: actions/configure-pages@v5
